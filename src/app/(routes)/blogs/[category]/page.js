@@ -4,7 +4,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import styles from "@/styles/BlogPage/CategoryPage.module.css";
-import BlogCard from "@/components/BlogsPage/BlogCard"; // Make sure this component is updated
+import Card from "@/components/BlogsPage/ui/Card"; // Make sure this component is updated
 import Breadcrumb from "@/components/BlogsPage/Breadcrumb";
 
 // CHANGED: Use process.env.NEXT_PUBLIC_API_URL_BLOG

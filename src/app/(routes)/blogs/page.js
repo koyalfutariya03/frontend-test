@@ -21,7 +21,7 @@ export default async function BlogIndexPage() {
   return (
     <>
       {/* Static HTML content for SEO (will be visible in page source) */}
-      <div id="seo-content" dangerouslySetInnerHTML={{ __html: staticHtml }} />
+      {/*<div id="seo-content" dangerouslySetInnerHTML={{ __html: staticHtml }} />
 
       {/* Dynamic React Content (rendered on client) */}
       <BlogClientContent />
