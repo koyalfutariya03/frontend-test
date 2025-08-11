@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronDown, ChevronUp, Smartphone, Brain, MessageCircle, Menu, X, BookOpen, GraduationCap, Filter, Search, ArrowRight } from 'lucide-react';
 import Card from '@/components/BlogsPage/ui/Card';
-import InterviewCards from '@/components/BlogsPage/interview';
+import InterviewCard from "@/components/interviewCard"; 
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 
@@ -196,7 +196,7 @@ const BlogPage = () => {
               <span className="text-slate-700 font-medium">{selectedCourse}</span>
             </div>
             <ChevronDown className={`w-5 h-5 text-slate-400 transition-transform duration-200 ${isDropdownOpen ? 'rotate-180' : ''}`} />
-          </button>
+          </button>a
           
           {isDropdownOpen && (
             <div className="absolute top-full left-0 right-0 mt-2 pt-2 bg-white border border-slate-200 rounded-xl shadow-xl z-50 overflow-hidden">
